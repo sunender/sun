@@ -1,1 +1,22 @@
+{
+    "version": "3.1.1",
+    "description": "高颜值第三方网易云播放器",
+    "homepage": "https://github.com/qier222/YesPlayMusic",
+    "license": "GPL-3.0",
+    "url": "https://github.com/qier222/YesPlayMusic/releases/download/v3.1.1/YesPlayMusic-3.1.1-windows-x64-portable.zip",
+    "hash": "sha256:c866fa8c3dba8a27dcf70b892357df9afc6bb657d5c46536f5295719f535da53",
+    "bin": "YesPlayMusic.exe",
+    "shortcuts": [
+        [
+            "YesPlayMusic.exe",
+            "YesPlayMusic"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/qier222/YesPlayMusic"
+    },
+    "autoupdate": {
+        "url": "https://github.com/qier222/YesPlayMusic/releases/download/v$version/YesPlayMusic-$version-windows-x64-portable.zip"
+    }
+}
 
