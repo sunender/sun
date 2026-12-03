@@ -1,0 +1,20 @@
+{
+    "version": "3.1.19",
+    "description": "纯粹直播：开源的多平台直播聚合播放器",
+    "homepage": "https://github.com/liuchuancong/pure_live",
+    "license": "Freeware",
+    "url": "https://github.com/liuchuancong/pure_live/releases/download/v3.1.19/PureLive-3.1.19-4108-windows-x64-portable.zip",
+    "hash": "b87a93a8a1fbe1f6dbd5bfa24f0bfe45ebe0e7c68249707870613d55c0694f6f",
+    "bin": "pure_live.exe",
+    "shortcuts": [
+        [
+            "pure_live.exe",
+            "纯粹直播"
+        ]
+    ],
+    "persist": "AppData",
+    "checkver": "github",
+    "autoupdate": {
+        "url": "https://github.com/liuchuancong/pure_live/releases/download/v$version/PureLive-$version-4108-windows-x64-portable.zip"
+    }
+}
